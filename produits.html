@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produits — AFROSTYLE SHOP</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <nav>
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🌍</div>
+        <span class="nav-logo-text">AFRO<span>STYLE</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="collections.html">Collections</a></li>
+        <li><a href="produits.html" class="active">Produits</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="contact.html" class="nav-cta">Commander</a></li>
+      </ul>
+      <div class="burger" id="burger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <div class="tag">Catalogue</div>
+      <h1>Nos Produits</h1>
+      <p>Découvrez notre sélection de vêtements et accessoires africains modernes.</p>
+    </div>
+  </section>
+
+  <!-- ===== PRODUITS ===== -->
+  <section>
+    <div class="container">
+
+      <!-- Filtres -->
+      <div class="filters" id="filters">
+        <button class="filter-btn active" onclick="filterProducts('tous', this)">Tous</button>
+        <button class="filter-btn" onclick="filterProducts('homme', this)">Homme</button>
+        <button class="filter-btn" onclick="filterProducts('femme', this)">Femme</button>
+        <button class="filter-btn" onclick="filterProducts('accessoire', this)">Accessoires</button>
+        <button class="filter-btn" onclick="filterProducts('tradition', this)">Tradition</button>
+      </div>
+
+      <!-- Grille -->
+      <div class="products-grid" id="productsGrid">
+
+        <div class="product-card" data-cat="homme">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&q=80" alt="Chemise wax" loading="lazy" />
+            <span class="product-badge">Homme</span>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Collection Homme</p>
+            <h3 class="product-name">Chemise Wax Premium</h3>
+            <p class="product-desc">Chemise moderne avec motifs africains, idéale pour sorties et événements. Disponible en S, M, L, XL.</p>
+            <div class="product-footer">
+              <div class="product-price">25 000 FCFA<small>En stock</small></div>
+              <a href="contact.html" class="btn btn-primary" style="padding:10px 16px;font-size:0.78rem;">Commander</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="femme">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1589156191108-c762ff4b96ab?w=400&q=80" alt="Robe africaine" loading="lazy" />
+            <span class="product-badge new">Nouveau</span>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Collection Femme</p>
+            <h3 class="product-name">Robe Africaine Élégante</h3>
+            <p class="product-desc">Robe stylée et confortable inspirée des tissus traditionnels. Coupe moderne et fluide.</p>
+            <div class="product-footer">
+              <div class="product-price">35 000 FCFA<small>En stock</small></div>
+              <a href="contact.html" class="btn btn-primary" style="padding:10px 16px;font-size:0.78rem;">Commander</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="tradition">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1523381294911-8d3cead13475?w=400&q=80" alt="Boubou moderne" loading="lazy" />
+            <span class="product-badge">Mixte</span>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Tenues Traditionnelles</p>
+            <h3 class="product-name">Boubou Moderne</h3>
+            <p class="product-desc">Boubou revisité avec une coupe contemporaine et des tissus wax aux couleurs vives.</p>
+            <div class="product-footer">
+              <div class="product-price">45 000 FCFA<small>Sur commande</small></div>
+              <a href="contact.html" class="btn btn-primary" style="padding:10px 16px;font-size:0.78rem;">Commander</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="accessoire">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&q=80" alt="Sac artisanal" loading="lazy" />
+            <span class="product-badge" style="background:var(--green);">Artisanal</span>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Accessoires</p>
+            <h3 class="product-name">Sac Artisanal Africain</h3>
+            <p class="product-desc">Sac fabriqué à la main, en cuir naturel et tissu africain. Pièce unique.</p>
+            <div class="product-footer">
+              <div class="product-price">18 000 FCFA<small>En stock</small></div>
+              <a href="contact.html" class="btn btn-primary" style="padding:10px 16px;font-size:0.78rem;">Commander</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="accessoire">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1603487742131-4160ec999306?w=400&q=80" alt="Sandales" loading="lazy" />
+            <span class="product-badge" style="background:var(--green);">Artisanal</span>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Accessoires</p>
+            <h3 class="product-name">Sandales Artisanales</h3>
+            <p class="product-desc">Sandales artisanales en cuir naturel, confortables et élégantes pour toutes les occasions.</p>
+            <div class="product-footer">
+              <div class="product-price">12 000 FCFA<small>En stock</small></div>
+              <a href="contact.html" class="btn btn-primary" style="padding:10px 16px;font-size:0.78rem;">Commander</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="homme">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt="Ensemble homme" loading="lazy" />
+            <span class="product-badge">Homme</span>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Collection Homme</p>
+            <h3 class="product-name">Ensemble Homme Wax</h3>
+            <p class="product-desc">Tenue complète chemise + pantalon assortis en wax. Parfait pour les grandes occasions.</p>
+            <div class="product-footer">
+              <div class="product-price">55 000 FCFA<small>Disponible</small></div>
+              <a href="contact.html" class="btn btn-primary" style="padding:10px 16px;font-size:0.78rem;">Commander</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="femme">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?w=400&q=80" alt="Jupe longue wax" loading="lazy" />
+            <span class="product-badge new">Nouveau</span>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Collection Femme</p>
+            <h3 class="product-name">Jupe Longue Wax</h3>
+            <p class="product-desc">Jupe longue et fluide en tissu wax aux couleurs vives. Style africain contemporain.</p>
+            <div class="product-footer">
+              <div class="product-price">22 000 FCFA<small>En stock</small></div>
+              <a href="contact.html" class="btn btn-primary" style="padding:10px 16px;font-size:0.78rem;">Commander</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="accessoire">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=400&q=80" alt="Accessoire traditionnel" loading="lazy" />
+            <span class="product-badge" style="background:var(--green);">Artisanal</span>
+          </div>
+          <div class="product-info">
+            <p class="product-category">Accessoires</p>
+            <h3 class="product-name">Parure Traditionnelle</h3>
+            <p class="product-desc">Bijoux et parures inspirés des traditions africaines, fabriqués par des artisans locaux.</p>
+            <div class="product-footer">
+              <div class="product-price">8 500 FCFA<small>En stock</small></div>
+              <a href="contact.html" class="btn btn-primary" style="padding:10px 16px;font-size:0.78rem;">Commander</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <div class="newsletter">
+    <div class="container" style="text-align:center;">
+      <h2>Vous ne trouvez pas ce que vous cherchez ?</h2>
+      <p>Contactez-nous pour une commande sur mesure, adaptée à vos envies et votre style.</p>
+      <a href="contact.html" class="btn btn-accent" style="margin-top:8px;">Commande personnalisée →</a>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="nav-logo-icon">🌍</div>
+            <span class="nav-logo-text">AFRO<span>STYLE</span></span>
+          </div>
+          <p>La mode africaine moderne, accessible à tous.</p>
+          <div class="social-links" style="margin-top:20px;">
+            <a href="#" class="social-link">📘</a>
+            <a href="#" class="social-link">📸</a>
+            <a href="#" class="social-link">🐦</a>
+            <a href="#" class="social-link">📺</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Liens rapides</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="produits.html">Produits</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <ul class="footer-links">
+            <li><a href="collections.html">Collection Homme</a></li>
+            <li><a href="collections.html">Collection Femme</a></li>
+            <li><a href="collections.html">Collection Enfant</a></li>
+            <li><a href="collections.html">Accessoires</a></li>
+            <li><a href="collections.html">Nouveautés</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">
+            <span class="icon">📍</span>
+            <span>12 Rue Blaise Diagne, Dakar</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="icon">📞</span>
+            <span>+221 77 000 00 00</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="icon">✉️</span>
+            <span>contact@afrostyleshop.sn</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 AFROSTYLE SHOP. Tous droits réservés.</p>
+        <p>Fait avec ❤️ à Dakar, Sénégal</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+
+    function filterProducts(cat, btn) {
+      // Mise à jour boutons
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      // Filtrage cartes
+      document.querySelectorAll('.product-card').forEach(card => {
+        if (cat === 'tous' || card.dataset.cat === cat) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

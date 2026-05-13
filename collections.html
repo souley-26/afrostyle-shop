@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collections — AFROSTYLE SHOP</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <nav>
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🌍</div>
+        <span class="nav-logo-text">AFRO<span>STYLE</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="collections.html" class="active">Collections</a></li>
+        <li><a href="produits.html">Produits</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="contact.html" class="nav-cta">Commander</a></li>
+      </ul>
+      <div class="burger" id="burger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <div class="tag">Nos univers</div>
+      <h1>Nos Collections</h1>
+      <p>Six univers de mode africaine moderne, pour tous les styles et toutes les occasions.</p>
+    </div>
+  </section>
+
+  <!-- ===== COLLECTIONS ===== -->
+  <section>
+    <div class="container">
+      <div class="collections-grid">
+
+        <!-- Homme -->
+        <div class="collection-card">
+          <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=600&q=80" alt="Collection Homme" loading="lazy" />
+          <div class="collection-overlay">
+            <div class="tag" style="background:rgba(217,119,6,0.25);color:#fde68a;">Homme</div>
+            <h3>Collection Homme</h3>
+            <p>Chemises, pantalons et ensembles modernes inspirés de la mode africaine.</p>
+            <a href="produits.html" class="btn btn-accent">Voir la collection</a>
+          </div>
+        </div>
+
+        <!-- Femme -->
+        <div class="collection-card">
+          <img src="https://images.unsplash.com/photo-1589156191108-c762ff4b96ab?w=600&q=80" alt="Collection Femme" loading="lazy" />
+          <div class="collection-overlay">
+            <div class="tag" style="background:rgba(217,119,6,0.25);color:#fde68a;">Femme</div>
+            <h3>Collection Femme</h3>
+            <p>Robes, jupes et tenues élégantes mêlant tissu wax et coupes contemporaines.</p>
+            <a href="produits.html" class="btn btn-accent">Voir la collection</a>
+          </div>
+        </div>
+
+        <!-- Enfant -->
+        <div class="collection-card">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=600&q=80" alt="Collection Enfant" loading="lazy" />
+          <div class="collection-overlay">
+            <div class="tag" style="background:rgba(6,95,70,0.3);color:#6ee7b7;">Enfant</div>
+            <h3>Collection Enfant</h3>
+            <p>Tenues colorées et confortables pour les enfants, inspirées des motifs africains.</p>
+            <a href="produits.html" class="btn btn-green">Voir la collection</a>
+          </div>
+        </div>
+
+        <!-- Accessoires -->
+        <div class="collection-card">
+          <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80" alt="Accessoires" loading="lazy" />
+          <div class="collection-overlay">
+            <div class="tag" style="background:rgba(217,119,6,0.25);color:#fde68a;">Accessoires</div>
+            <h3>Accessoires</h3>
+            <p>Sacs, bijoux et accessoires artisanaux fabriqués localement avec passion.</p>
+            <a href="produits.html" class="btn btn-accent">Voir la collection</a>
+          </div>
+        </div>
+
+        <!-- Nouveautés -->
+        <div class="collection-card">
+          <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?w=600&q=80" alt="Nouveautés" loading="lazy" />
+          <div class="collection-overlay">
+            <div class="tag" style="background:rgba(146,64,14,0.35);color:#fcd34d;">Nouveau</div>
+            <h3>Nouveautés 2026</h3>
+            <p>Les dernières créations de la saison, tendances et exclusives.</p>
+            <a href="produits.html" class="btn btn-primary">Voir la collection</a>
+          </div>
+        </div>
+
+        <!-- Tenues traditionnelles -->
+        <div class="collection-card">
+          <img src="https://images.unsplash.com/photo-1523381294911-8d3cead13475?w=600&q=80" alt="Tenues traditionnelles modernes" loading="lazy" />
+          <div class="collection-overlay">
+            <div class="tag" style="background:rgba(217,119,6,0.25);color:#fde68a;">Tradition</div>
+            <h3>Tenues Traditionnelles Modernes</h3>
+            <p>Boubous, kaftans et grand-boubous revisités pour un look actuel.</p>
+            <a href="produits.html" class="btn btn-accent">Voir la collection</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section class="bg-light">
+    <div class="container" style="text-align:center;">
+      <div class="tag">Commandez maintenant</div>
+      <h2 class="section-title">Une pièce vous a séduit ?</h2>
+      <p class="section-subtitle" style="margin:0 auto 32px;">Passez votre commande directement depuis notre formulaire de contact. Nous vous répondons sous 24h.</p>
+      <a href="contact.html" class="btn btn-primary">Passer une commande →</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="nav-logo-icon">🌍</div>
+            <span class="nav-logo-text">AFRO<span>STYLE</span></span>
+          </div>
+          <p>La mode africaine moderne, accessible à tous.</p>
+          <div class="social-links" style="margin-top:20px;">
+            <a href="#" class="social-link">📘</a>
+            <a href="#" class="social-link">📸</a>
+            <a href="#" class="social-link">🐦</a>
+            <a href="#" class="social-link">📺</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Liens rapides</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="produits.html">Produits</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <ul class="footer-links">
+            <li><a href="collections.html">Collection Homme</a></li>
+            <li><a href="collections.html">Collection Femme</a></li>
+            <li><a href="collections.html">Collection Enfant</a></li>
+            <li><a href="collections.html">Accessoires</a></li>
+            <li><a href="collections.html">Nouveautés</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">
+            <span class="icon">📍</span>
+            <span>12 Rue Blaise Diagne, Dakar</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="icon">📞</span>
+            <span>+221 77 000 00 00</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="icon">✉️</span>
+            <span>contact@afrostyleshop.sn</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 AFROSTYLE SHOP. Tous droits réservés.</p>
+        <p>Fait avec ❤️ à Dakar, Sénégal</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

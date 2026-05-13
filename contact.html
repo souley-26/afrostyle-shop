@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Commande — AFROSTYLE SHOP</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <nav>
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">🌍</div>
+        <span class="nav-logo-text">AFRO<span>STYLE</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="collections.html">Collections</a></li>
+        <li><a href="produits.html">Produits</a></li>
+        <li><a href="about.html">À propos</a></li>
+        <li><a href="contact.html" class="active nav-cta">Commander</a></li>
+      </ul>
+      <div class="burger" id="burger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== CONTACT HERO ===== -->
+  <section class="contact-hero">
+    <div class="contact-hero-content">
+      <div class="tag">Commande & Contact</div>
+      <h1>Passez votre commande</h1>
+      <p>Remplissez le formulaire ci-dessous et notre équipe vous contacte sous 24h pour confirmer votre commande.</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT LAYOUT ===== -->
+  <section>
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- Infos contact -->
+        <div class="contact-info-box">
+          <h3>Nos coordonnées</h3>
+
+          <div class="contact-info-item">
+            <div class="ci-icon">📍</div>
+            <div>
+              <h4>Adresse</h4>
+              <p>12 Rue Blaise Diagne<br>Dakar, Sénégal</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="ci-icon">📞</div>
+            <div>
+              <h4>Téléphone</h4>
+              <p>+221 77 000 00 00<br>+221 33 000 00 00</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="ci-icon">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <p>contact@afrostyleshop.sn<br>commandes@afrostyleshop.sn</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="ci-icon">🕐</div>
+            <div>
+              <h4>Horaires</h4>
+              <p>Lundi – Samedi<br>9h00 – 19h00</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="ci-icon">🚚</div>
+            <div>
+              <h4>Livraison</h4>
+              <p>Dakar : 24–48h<br>Sénégal : 3–5 jours</p>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="#" class="social-link" title="Facebook">📘</a>
+            <a href="#" class="social-link" title="Instagram">📸</a>
+            <a href="#" class="social-link" title="Twitter">🐦</a>
+            <a href="#" class="social-link" title="YouTube">📺</a>
+          </div>
+        </div>
+
+        <!-- Formulaire -->
+        <div class="form-box">
+          <div class="tag">Formulaire de commande</div>
+          <h3>Votre demande</h3>
+
+          <form id="commandeForm" onsubmit="handleSubmit(event)" novalidate>
+            <div class="form-grid">
+
+              <div class="form-group">
+                <label for="nom">Nom complet <span class="req">*</span></label>
+                <input type="text" id="nom" name="nom" placeholder="Ex : Fatou Diallo" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Adresse e-mail <span class="req">*</span></label>
+                <input type="email" id="email" name="email" placeholder="votre@email.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="telephone">Numéro de téléphone <span class="req">*</span></label>
+                <input type="tel" id="telephone" name="telephone" placeholder="+221 77 000 00 00" required />
+              </div>
+
+              <div class="form-group">
+                <label for="produit">Produit souhaité <span class="req">*</span></label>
+                <select id="produit" name="produit" required>
+                  <option value="">-- Choisir un produit --</option>
+                  <option value="chemise-wax">Chemise Wax Premium</option>
+                  <option value="robe-africaine">Robe Africaine Élégante</option>
+                  <option value="boubou-moderne">Boubou Moderne</option>
+                  <option value="sac-artisanal">Sac Artisanal Africain</option>
+                  <option value="sandales">Sandales Artisanales</option>
+                  <option value="ensemble-homme">Ensemble Homme Wax</option>
+                  <option value="jupe-longue">Jupe Longue Wax</option>
+                  <option value="parure">Parure Traditionnelle</option>
+                  <option value="autre">Autre (précisez dans le message)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="taille">Taille <span class="req">*</span></label>
+                <select id="taille" name="taille" required>
+                  <option value="">-- Choisir une taille --</option>
+                  <option value="xs">XS (Extra Small)</option>
+                  <option value="s">S (Small)</option>
+                  <option value="m">M (Medium)</option>
+                  <option value="l">L (Large)</option>
+                  <option value="xl">XL (Extra Large)</option>
+                  <option value="xxl">XXL</option>
+                  <option value="sur-mesure">Sur mesure</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="couleur">Couleur préférée <span class="req">*</span></label>
+                <input type="text" id="couleur" name="couleur" placeholder="Ex : wax bleu, orange vif..." required />
+              </div>
+
+              <div class="form-group full">
+                <label for="message">Message / Précisions <span class="req">*</span></label>
+                <textarea id="message" name="message" placeholder="Décrivez votre commande, vos préférences, ou posez vos questions ici..." required></textarea>
+              </div>
+
+            </div>
+
+            <div class="form-submit">
+              <button type="submit" class="btn btn-primary">
+                Envoyer ma demande ✦
+              </button>
+              <p class="form-note">
+                * Champs obligatoires. Réponse sous 24h ouvrés.
+              </p>
+            </div>
+          </form>
+
+          <!-- Message de succès (caché par défaut) -->
+          <div id="successMsg" style="display:none;margin-top:24px;padding:24px;background:#D1FAE5;border:2px solid #065F46;border-radius:12px;text-align:center;">
+            <div style="font-size:2rem;margin-bottom:12px;">✅</div>
+            <h4 style="color:#065F46;margin-bottom:8px;font-family:'Playfair Display',serif;">Demande envoyée avec succès !</h4>
+            <p style="color:#047857;font-size:0.9rem;">Merci pour votre commande. Notre équipe vous contactera sous 24h pour confirmer les détails.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ RAPIDE ===== -->
+  <section class="bg-light">
+    <div class="container">
+      <div style="text-align:center;margin-bottom:48px;">
+        <div class="tag">FAQ</div>
+        <h2 class="section-title">Questions fréquentes</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;">
+        <div class="avantage-card">
+          <div class="avantage-icon">📦</div>
+          <h3>Délai de livraison</h3>
+          <p>48h à Dakar, 3–5 jours dans le reste du Sénégal. Commandes sur mesure : 7 jours ouvrés.</p>
+        </div>
+        <div class="avantage-card">
+          <div class="avantage-icon">📏</div>
+          <h3>Mesures sur mesure</h3>
+          <p>Nous réalisons des confections sur mesure. Mentionnez-le dans votre message et nous vous contacterons pour vos mesures.</p>
+        </div>
+        <div class="avantage-card">
+          <div class="avantage-icon">💳</div>
+          <h3>Modes de paiement</h3>
+          <p>Paiement à la livraison, Orange Money, Wave ou virement bancaire. Toutes les infos vous seront communiquées à la confirmation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="nav-logo-icon">🌍</div>
+            <span class="nav-logo-text">AFRO<span>STYLE</span></span>
+          </div>
+          <p>La mode africaine moderne, accessible à tous.</p>
+          <div class="social-links" style="margin-top:20px;">
+            <a href="#" class="social-link">📘</a>
+            <a href="#" class="social-link">📸</a>
+            <a href="#" class="social-link">🐦</a>
+            <a href="#" class="social-link">📺</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Liens rapides</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="collections.html">Collections</a></li>
+            <li><a href="produits.html">Produits</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <ul class="footer-links">
+            <li><a href="collections.html">Collection Homme</a></li>
+            <li><a href="collections.html">Collection Femme</a></li>
+            <li><a href="collections.html">Collection Enfant</a></li>
+            <li><a href="collections.html">Accessoires</a></li>
+            <li><a href="collections.html">Nouveautés</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">
+            <span class="icon">📍</span>
+            <span>12 Rue Blaise Diagne, Dakar</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="icon">📞</span>
+            <span>+221 77 000 00 00</span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="icon">✉️</span>
+            <span>contact@afrostyleshop.sn</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 AFROSTYLE SHOP. Tous droits réservés.</p>
+        <p>Fait avec ❤️ à Dakar, Sénégal</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      const form = document.getElementById('commandeForm');
+      const inputs = form.querySelectorAll('[required]');
+      let valid = true;
+
+      inputs.forEach(input => {
+        if (!input.value.trim()) {
+          input.style.borderColor = '#EF4444';
+          valid = false;
+        } else {
+          input.style.borderColor = '';
+        }
+      });
+
+      if (valid) {
+        form.style.display = 'none';
+        document.getElementById('successMsg').style.display = 'block';
+        window.scrollTo({ top: document.getElementById('successMsg').offsetTop - 100, behavior: 'smooth' });
+      }
+    }
+  </script>
+</body>
+</html>
